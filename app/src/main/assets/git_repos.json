@@ -1,0 +1,23 @@
+[
+  {
+    "name": "DayUp官方教务仓库",
+    "type": "OFFICIAL",
+    "url": "https://github.com/ChitandaEru520/dayup-school-repository.git",
+    "branch": "main",
+    "editable": false
+  },
+  {
+    "name": "自定义仓库",
+    "type": "CUSTOM",
+    "url": "",
+    "branch": "",
+    "editable": true
+  },
+  {
+    "name": "私有仓库",
+    "type": "PRIVATE_REPO",
+    "url": "",
+    "branch": "",
+    "editable": true
+  }
+]
